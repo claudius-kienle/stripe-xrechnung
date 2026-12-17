@@ -45,6 +45,10 @@ Pass any `Seller` field to override or add one, e.g.
 `seller_from_stripe(key, small_business=True, legal_registration_id="HRB 12345")`.
 If something required is missing, a `MissingDataError` names the Dashboard setting.
 
+The buyer must be able to identify you (BR-CO-26) by your USt-IdNr., a register number
+(`legal_registration_id`) or a seller ID (`seller_id`, BT-29). A Steuernummer alone is not enough:
+a small business (Kleinunternehmer) can apply for a USt-IdNr. free of charge at the BZSt.
+
 Without Stripe, build it yourself:
 
 ```python

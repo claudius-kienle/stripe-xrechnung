@@ -50,10 +50,17 @@ def test_overrides_win():
 
 
 def test_small_business_seller_from_account_converts():
-    seller = seller_from_account(ACCOUNT, [STEUERNUMMER], small_business=True)
+    seller = seller_from_account(ACCOUNT, [STEUERNUMMER, VAT_ID], small_business=True)
     data = convert_invoice(cases.load("small_business_untaxed"), seller)
     assert data["BG-4"]["tax_identifier"] == "12/345/67890"
+    assert data["BG-4"]["vat_identifier"] == "DE123456789"
     assert data["BG-23"][0]["BT-118"] == "E"
+
+
+def test_small_business_with_only_steuernummer_is_refused():
+    seller = seller_from_account(ACCOUNT, [STEUERNUMMER], small_business=True)
+    with pytest.raises(MissingDataError, match="BR-CO-26"):
+        convert_invoice(cases.load("small_business_untaxed"), seller)
 
 
 def test_missing_public_details_name_the_dashboard_setting():

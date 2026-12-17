@@ -13,6 +13,8 @@ class Seller:
     """The issuer of the invoices (you). XRechnung needs more about the seller than Stripe stores.
 
     Give ``vat_id`` (USt-IdNr.) or ``tax_number`` (Steuernummer), or both (BR-DE-16).
+    The buyer must also be able to identify you (BR-CO-26): give ``vat_id``, ``legal_registration_id`` or
+    ``seller_id``. A ``tax_number`` alone is not enough; a small business can get a USt-IdNr. too.
     ``tax_number`` is required when an invoice has a line that is not subject to German VAT
     (category O), because such an invoice must not carry a VAT identifier (BR-O-2).
     """
@@ -34,6 +36,8 @@ class Seller:
     vat_id: str | None = None
     tax_number: str | None = None
     trading_name: str | None = None
+    seller_id: str | None = None
+    """BT-29, an identifier the buyer knows you by, without a scheme (``ram:ID`` / ``cbc:ID``)."""
     legal_registration_id: str | None = None
     """BT-30, for example the Handelsregisternummer."""
     legal_info: str | None = None

@@ -159,6 +159,17 @@ def test_english_texts():
     assert data["BG-23"][0]["BT-120"].startswith("Reverse charge")
 
 
+def test_seller_must_be_identifiable():
+    seller = dataclasses.replace(cases.SMALL_BUSINESS, vat_id=None)  # only a Steuernummer
+    with pytest.raises(MissingDataError, match="BR-CO-26"):
+        convert_invoice(_bundle("small_business_untaxed"), seller)
+
+
+def test_seller_id_identifies_seller():
+    data = convert_invoice(_bundle("small_business_untaxed"), cases.SMALL_BUSINESS_SELLER_ID)
+    assert data["BG-4"]["identifiers"] == {"": "12/345/67890"}
+
+
 def test_seller_validation():
     with pytest.raises(MissingDataError, match="BR-DE-16"):
         dataclasses.replace(cases.SELLER, vat_id=None, tax_number=None)

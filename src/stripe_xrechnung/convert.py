@@ -608,6 +608,13 @@ def _seller_party(seller: Seller, *, include_vat_id: bool) -> dict[str, Any]:
         "vat_identifier": seller.vat_id if include_vat_id else None,
     }
     party.update({k: v for k, v in optional.items() if v})
+    if seller.seller_id:
+        party["identifiers"] = {"": seller.seller_id}
+    if not (seller.seller_id or seller.legal_registration_id or party.get("vat_identifier")):
+        raise MissingDataError(
+            "the buyer cannot identify the seller (BR-CO-26). Set Seller.vat_id (USt-IdNr.), "
+            "Seller.legal_registration_id or Seller.seller_id."
+        )
     if not include_vat_id and not seller.tax_number:
         raise MissingDataError(
             "the invoice has lines not subject to VAT (category O), which must not show a VAT ID (BR-O-2). "

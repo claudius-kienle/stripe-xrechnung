@@ -1,0 +1,222 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1UniA9RIOgsyrVmr5BAS5fyS",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 4900,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 4900,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "send_invoice",
+  "created": 1797527297,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMtR28mJ3JlLW",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+small_business_untaxed@example.org",
+  "customer_name": "Kleine Schule",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [],
+  "description": null,
+  "discounts": [],
+  "due_date": 1798736897,
+  "effective_at": 1797527298,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:small_business_untaxed"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9673",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527297,
+  "period_start": 1797527297,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527298,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 4900,
+  "subtotal_excluding_tax": 4900,
+  "test_clock": null,
+  "total": 4900,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 4900,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [],
+  "webhooks_delivered_at": 1797527298
+ },
+ "lines": [
+  {
+   "id": "il_1UniAARIOgsyrVmr2IpylhfL",
+   "object": "line_item",
+   "amount": 4900,
+   "currency": "eur",
+   "description": "Lizenz ohne USt",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniA9RIOgsyrVmr5BAS5fyS",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:small_business_untaxed"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniAARIOgsyrVmrjD3ap8Mn",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527298,
+    "start": 1797527298
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1UniAARIOgsyrVmr06d4q79H",
+     "product": "prod_VpMtQ9PFVXFNIF"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "4900"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 4900,
+   "taxes": []
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMtR28mJ3JlLW",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527297,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+small_business_untaxed@example.org",
+  "invoice_prefix": "CCTNJJHB",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:small_business_untaxed"
+  },
+  "name": "Kleine Schule",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {},
+ "discounts": {},
+ "products": {
+  "prod_VpMtQ9PFVXFNIF": {
+   "id": "prod_VpMtQ9PFVXFNIF",
+   "name": "Lizenz ohne USt",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "small_business_untaxed"
+}
