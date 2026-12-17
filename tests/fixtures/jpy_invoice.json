@@ -1,0 +1,290 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1UniBuRIOgsyrVmr0K9zXaRk",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 11899,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 11899,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "send_invoice",
+  "created": 1797527406,
+  "currency": "jpy",
+  "custom_fields": null,
+  "customer": "cus_VpMvSXYWaGq7yX",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+jpy_invoice@example.org",
+  "customer_name": "Example Gakuen",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797527383,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180942"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1798737006,
+  "effective_at": 1797527408,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:jpy_invoice"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9678",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527406,
+  "period_start": 1797527406,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527408,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 9999,
+  "subtotal_excluding_tax": 9999,
+  "test_clock": null,
+  "total": 11899,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 9999,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 1900,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 9999,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527407
+ },
+ "lines": [
+  {
+   "id": "il_1UniBvRIOgsyrVmrM5CoqrlW",
+   "object": "line_item",
+   "amount": 9999,
+   "currency": "jpy",
+   "description": "License (JPY)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniBuRIOgsyrVmr0K9zXaRk",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:jpy_invoice"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniBvRIOgsyrVmrDRhQKual",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527407,
+    "start": 1797527407
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1UniBvRIOgsyrVmrZ5mR4DWW",
+     "product": "prod_VpMvjsV74xxuhp"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "3333"
+   },
+   "quantity": 3,
+   "quantity_decimal": "3",
+   "subtotal": 9999,
+   "taxes": [
+    {
+     "amount": 1900,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 9999,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMvSXYWaGq7yX",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527406,
+  "currency": "jpy",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+jpy_invoice@example.org",
+  "invoice_prefix": "ILP1VIG7",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:jpy_invoice"
+  },
+  "name": "Example Gakuen",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1UniBXRIOgsyrVmrs4WoB5IN": {
+   "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797527383,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMvjsV74xxuhp": {
+   "id": "prod_VpMvjsV74xxuhp",
+   "name": "License (JPY)",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "jpy_invoice"
+}

@@ -1,0 +1,349 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni7cRIOgsyrVmrRbTTXPds",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 4463,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 4463,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "subscription_create",
+  "collection_method": "send_invoice",
+  "created": 1797527140,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMrvl7GNuosdN",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+volume_tiers@example.org",
+  "customer_name": "Schule mit Volumenpreis",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797526968,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1799946340,
+  "effective_at": 1797527141,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {},
+  "next_payment_attempt": null,
+  "number": "INV-9668",
+  "on_behalf_of": null,
+  "parent": {
+   "quote_details": null,
+   "subscription_details": {
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248:volume_tiers"
+    },
+    "subscription": "sub_1Uni7cRIOgsyrVmrsF6lQYqz"
+   },
+   "type": "subscription_details"
+  },
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527140,
+  "period_start": 1797527140,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": null,
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527141,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 3750,
+  "subtotal_excluding_tax": 3750,
+  "test_clock": null,
+  "total": 4463,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 3750,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 713,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 3750,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527141
+ },
+ "lines": [
+  {
+   "id": "il_1Uni7cRIOgsyrVmr8LYEc5eQ",
+   "object": "line_item",
+   "amount": 3250,
+   "currency": "eur",
+   "description": "13 × Nutzer (Volumen) (Stufe 2 zu €2.50 / Monat)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni7cRIOgsyrVmrRbTTXPds",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:volume_tiers"
+   },
+   "parent": {
+    "invoice_item_details": null,
+    "subscription_item_details": {
+     "invoice_item": null,
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": "sub_1Uni7cRIOgsyrVmrsF6lQYqz",
+     "subscription_item": "si_VpMr9D07Rrh5TT"
+    },
+    "type": "subscription_item_details"
+   },
+   "period": {
+    "end": 1800205540,
+    "start": 1797527140
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni7bRIOgsyrVmrTKiq3GjT",
+     "product": "prod_VpMr72TmNh5axA"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "250"
+   },
+   "quantity": 13,
+   "quantity_decimal": "13",
+   "subtotal": 3250,
+   "taxes": [
+    {
+     "amount": 618,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 3250,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni7dRIOgsyrVmrfq9vxIQ3",
+   "object": "line_item",
+   "amount": 500,
+   "currency": "eur",
+   "description": "Nutzer (Volumen) (Stufe 2 zu €5.00 / Monat)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni7cRIOgsyrVmrRbTTXPds",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:volume_tiers"
+   },
+   "parent": {
+    "invoice_item_details": null,
+    "subscription_item_details": {
+     "invoice_item": null,
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": "sub_1Uni7cRIOgsyrVmrsF6lQYqz",
+     "subscription_item": "si_VpMr9D07Rrh5TT"
+    },
+    "type": "subscription_item_details"
+   },
+   "period": {
+    "end": 1800205540,
+    "start": 1797527140
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni7bRIOgsyrVmrTKiq3GjT",
+     "product": "prod_VpMr72TmNh5axA"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": null
+   },
+   "quantity": 0,
+   "quantity_decimal": "0",
+   "subtotal": 500,
+   "taxes": [
+    {
+     "amount": 95,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 500,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMrvl7GNuosdN",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527138,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+volume_tiers@example.org",
+  "invoice_prefix": "XSTRC7YF",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:volume_tiers"
+  },
+  "name": "Schule mit Volumenpreis",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1Uni4qRIOgsyrVmrtI5FyWJR": {
+   "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797526968,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMr72TmNh5axA": {
+   "id": "prod_VpMr72TmNh5axA",
+   "name": "Nutzer (Volumen)",
+   "description": null,
+   "unit_label": null,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   }
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "volume_tiers"
+}

@@ -1,0 +1,482 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1UniBYRIOgsyrVmrWeX4nZjD",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 21735,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 21735,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "send_invoice",
+  "created": 1797527384,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMvF0k9637J9I",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+mixed_rates_amount_off@example.org",
+  "customer_name": "Realschule Musterdorf",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [],
+  "description": null,
+  "discounts": [
+   "di_1UniBYRIOgsyrVmrvPnWZDan"
+  ],
+  "due_date": 1798736984,
+  "effective_at": 1797527387,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:mixed_rates_amount_off"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9676",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527384,
+  "period_start": 1797527384,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527387,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 20493,
+  "subtotal_excluding_tax": 20493,
+  "test_clock": null,
+  "total": 21735,
+  "total_discount_amounts": [
+   {
+    "amount": 1234,
+    "discount": "di_1UniBYRIOgsyrVmrvPnWZDan"
+   }
+  ],
+  "total_excluding_tax": 19259,
+  "total_pretax_credit_amounts": [
+   {
+    "amount": 1234,
+    "discount": "di_1UniBYRIOgsyrVmrvPnWZDan",
+    "type": "discount"
+   }
+  ],
+  "total_taxes": [
+   {
+    "amount": 1785,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 9397,
+    "type": "tax_rate_details"
+   },
+   {
+    "amount": 691,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1UniBYRIOgsyrVmrKHz9vubA"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 9862,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527385
+ },
+ "lines": [
+  {
+   "id": "il_1UniBaRIOgsyrVmrKFabepwB",
+   "object": "line_item",
+   "amount": 1,
+   "currency": "eur",
+   "description": "Rundung",
+   "discount_amounts": [
+    {
+     "amount": 0,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan"
+    }
+   ],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniBYRIOgsyrVmrWeX4nZjD",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:mixed_rates_amount_off"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniBaRIOgsyrVmrLm05WRzO",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527386,
+    "start": 1797527386
+   },
+   "pretax_credit_amounts": [
+    {
+     "amount": 0,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan",
+     "type": "discount"
+    }
+   ],
+   "pricing": {
+    "price_details": {
+     "price": "price_1UniBaRIOgsyrVmrf1aAalQK",
+     "product": "prod_VpMvDrvxFMQUTc"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "1"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 1,
+   "taxes": [
+    {
+     "amount": 0,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 1,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1UniBZRIOgsyrVmrU5uI3Iyv",
+   "object": "line_item",
+   "amount": 10493,
+   "currency": "eur",
+   "description": "Broschüren (7 %)",
+   "discount_amounts": [
+    {
+     "amount": 631,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan"
+    }
+   ],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniBYRIOgsyrVmrWeX4nZjD",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:mixed_rates_amount_off"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniBZRIOgsyrVmrCh9mVEW0",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527385,
+    "start": 1797527385
+   },
+   "pretax_credit_amounts": [
+    {
+     "amount": 631,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan",
+     "type": "discount"
+    }
+   ],
+   "pricing": {
+    "price_details": {
+     "price": "price_1UniBZRIOgsyrVmrByqfpggj",
+     "product": "prod_VpMvdoeLghw4Gt"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "1499"
+   },
+   "quantity": 7,
+   "quantity_decimal": "7",
+   "subtotal": 10493,
+   "taxes": [
+    {
+     "amount": 691,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBYRIOgsyrVmrKHz9vubA"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 9862,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1UniBZRIOgsyrVmrI1rLu83G",
+   "object": "line_item",
+   "amount": 9999,
+   "currency": "eur",
+   "description": "Software (19 %)",
+   "discount_amounts": [
+    {
+     "amount": 603,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan"
+    }
+   ],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniBYRIOgsyrVmrWeX4nZjD",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:mixed_rates_amount_off"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniBZRIOgsyrVmrNrQmgjOz",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527385,
+    "start": 1797527385
+   },
+   "pretax_credit_amounts": [
+    {
+     "amount": 603,
+     "discount": "di_1UniBYRIOgsyrVmrvPnWZDan",
+     "type": "discount"
+    }
+   ],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni53RIOgsyrVmrlFVb9X5c",
+     "product": "prod_VpMoQ4WmIVhNbz"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "9999"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 9999,
+   "taxes": [
+    {
+     "amount": 1785,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 9396,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMvF0k9637J9I",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527383,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+mixed_rates_amount_off@example.org",
+  "invoice_prefix": "WGU4ZEFI",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:mixed_rates_amount_off"
+  },
+  "name": "Realschule Musterdorf",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1UniBXRIOgsyrVmrs4WoB5IN": {
+   "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797527383,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  },
+  "txr_1UniBYRIOgsyrVmrKHz9vubA": {
+   "id": "txr_1UniBYRIOgsyrVmrKHz9vubA",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797527384,
+   "description": null,
+   "display_name": "USt ermäßigt",
+   "effective_percentage": 7.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942"
+   },
+   "percentage": 7.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {
+  "di_1UniBYRIOgsyrVmrvPnWZDan": {
+   "id": "di_1UniBYRIOgsyrVmrvPnWZDan",
+   "deleted": false,
+   "coupon": {
+    "id": "6xqf5eDe",
+    "name": "Gutschein 12,34 €",
+    "percent_off": null,
+    "amount_off": 1234,
+    "currency": "eur"
+   },
+   "promotion_code": null
+  }
+ },
+ "products": {
+  "prod_VpMvDrvxFMQUTc": {
+   "id": "prod_VpMvDrvxFMQUTc",
+   "name": "Rundung",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMvdoeLghw4Gt": {
+   "id": "prod_VpMvdoeLghw4Gt",
+   "name": "Broschüren (7 %)",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMoQ4WmIVhNbz": {
+   "id": "prod_VpMoQ4WmIVhNbz",
+   "name": "Software (19 %)",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "mixed_rates_amount_off"
+}

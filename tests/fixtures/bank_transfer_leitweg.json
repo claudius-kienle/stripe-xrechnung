@@ -1,0 +1,323 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni5WRIOgsyrVmr9j5wK4PF",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 11781,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 11781,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "subscription_create",
+  "collection_method": "send_invoice",
+  "created": 1797527010,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMpj8k0I3zENY",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Amt 14 - Beispiel-Gymnasium",
+   "line2": "Marktplatz 1",
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnungen@example.org",
+  "customer_name": "Stadt Beispielstadt",
+  "customer_phone": null,
+  "customer_shipping": {
+   "address": {
+    "city": "Beispielstadt",
+    "country": "DE",
+    "line1": "Schulweg 11",
+    "line2": null,
+    "postal_code": "54321",
+    "state": null
+   },
+   "name": "Beispiel-Gymnasium",
+   "phone": null
+  },
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797526968,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1799946210,
+  "effective_at": 1797527011,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {},
+  "next_payment_attempt": null,
+  "number": "INV-9654",
+  "on_behalf_of": null,
+  "parent": {
+   "quote_details": null,
+   "subscription_details": {
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248:bank_transfer_leitweg"
+    },
+    "subscription": "sub_1Uni5WRIOgsyrVmryQ5uTbwD"
+   },
+   "type": "subscription_details"
+  },
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": [
+    "customer_balance"
+   ]
+  },
+  "period_end": 1797527010,
+  "period_start": 1797527010,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": null,
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527011,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 9900,
+  "subtotal_excluding_tax": 9900,
+  "test_clock": null,
+  "total": 11781,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 9900,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 1881,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 9900,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527011
+ },
+ "lines": [
+  {
+   "id": "il_1Uni5WRIOgsyrVmr3y2Ys646",
+   "object": "line_item",
+   "amount": 9900,
+   "currency": "eur",
+   "description": "1 × Abo Jahr (zu €99.00 / Jahr)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni5WRIOgsyrVmr9j5wK4PF",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:bank_transfer_leitweg"
+   },
+   "parent": {
+    "invoice_item_details": null,
+    "subscription_item_details": {
+     "invoice_item": null,
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": "sub_1Uni5WRIOgsyrVmryQ5uTbwD",
+     "subscription_item": "si_VpMpD2P4DL2rEW"
+    },
+    "type": "subscription_item_details"
+   },
+   "period": {
+    "end": 1829063010,
+    "start": 1797527010
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni5VRIOgsyrVmrGq2iKYbV",
+     "product": "prod_VpMpt6trDHTJwl"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "9900"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 9900,
+   "taxes": [
+    {
+     "amount": 1881,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 9900,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMpj8k0I3zENY",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Amt 14 - Beispiel-Gymnasium",
+   "line2": "Marktplatz 1",
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527008,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnungen@example.org",
+  "invoice_prefix": "XA6H6CUP",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "leitweg_id": "04011000-1234512345-06",
+   "stripe_xrechnung_fixture": "20261217180248:bank_transfer_leitweg"
+  },
+  "name": "Stadt Beispielstadt",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": {
+   "address": {
+    "city": "Beispielstadt",
+    "country": "DE",
+    "line1": "Schulweg 11",
+    "line2": null,
+    "postal_code": "54321",
+    "state": null
+   },
+   "name": "Beispiel-Gymnasium",
+   "phone": null
+  },
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1Uni4qRIOgsyrVmrtI5FyWJR": {
+   "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797526968,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMpt6trDHTJwl": {
+   "id": "prod_VpMpt6trDHTJwl",
+   "name": "Abo Jahr",
+   "description": null,
+   "unit_label": null,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   }
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": {
+   "type": "iban",
+   "iban": "DE645012069934145478227",
+   "bic": "SOGEDEFFXXX",
+   "account_holder_name": "Carol Watkins"
+  },
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "bank_transfer_leitweg"
+}

@@ -1,0 +1,455 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "credit_note",
+ "invoice": {
+  "id": "in_1UniCJRIOgsyrVmrtVOoYQT2",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 15351,
+  "amount_overpaid": 0,
+  "amount_paid": 15351,
+  "amount_remaining": 0,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 1,
+  "attempted": true,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "charge_automatically",
+  "created": 1797527431,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMwLtd5xwQ2CV",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+credit_note_balance_custom@example.org",
+  "customer_name": "Schule mit Gutschrift",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797527383,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180942"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": null,
+  "effective_at": 1797527433,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:credit_note_balance_custom"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9680",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527431,
+  "period_start": 1797527431,
+  "post_payment_credit_notes_amount": 1190,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "paid",
+  "status_transitions": {
+   "finalized_at": 1797527433,
+   "marked_uncollectible_at": null,
+   "paid_at": 1797527434,
+   "voided_at": null
+  },
+  "subtotal": 12900,
+  "subtotal_excluding_tax": 12900,
+  "test_clock": null,
+  "total": 15351,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 12900,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 2451,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 12900,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527432
+ },
+ "lines": [
+  {
+   "id": "il_1UniCKRIOgsyrVmrCU62ELzE",
+   "object": "line_item",
+   "amount": 3000,
+   "currency": "eur",
+   "description": "Zusatzmodul",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniCJRIOgsyrVmrtVOoYQT2",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:credit_note_balance_custom"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniCKRIOgsyrVmrSxjcB7RO",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527432,
+    "start": 1797527432
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1UniC6RIOgsyrVmr2kXwdYJg",
+     "product": "prod_VpMokc9rgKqSWE"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "1500"
+   },
+   "quantity": 2,
+   "quantity_decimal": "2",
+   "subtotal": 3000,
+   "taxes": [
+    {
+     "amount": 570,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 3000,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1UniCKRIOgsyrVmrTlDmdF9s",
+   "object": "line_item",
+   "amount": 9900,
+   "currency": "eur",
+   "description": "Jahreslizenz",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1UniCJRIOgsyrVmrtVOoYQT2",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942:credit_note_balance_custom"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1UniCKRIOgsyrVmrByebZvmI",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527432,
+    "start": 1797527432
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni7uRIOgsyrVmrZgIO9Txi",
+     "product": "prod_VpMoNLdCi2TKRO"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "9900"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 9900,
+   "taxes": [
+    {
+     "amount": 1881,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 9900,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMwLtd5xwQ2CV",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": -1190,
+  "created": 1797527430,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+credit_note_balance_custom@example.org",
+  "invoice_prefix": "LCGGKQE5",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": "pm_1UniCIRIOgsyrVmr1U91ZcsZ",
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:credit_note_balance_custom"
+  },
+  "name": "Schule mit Gutschrift",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1UniBXRIOgsyrVmrs4WoB5IN": {
+   "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797527383,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180942"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMokc9rgKqSWE": {
+   "id": "prod_VpMokc9rgKqSWE",
+   "name": "Zusatzmodul",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMoNLdCi2TKRO": {
+   "id": "prod_VpMoNLdCi2TKRO",
+   "name": "Jahreslizenz",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": null,
+ "pdf": null,
+ "credit_note": {
+  "id": "cn_1UniCPRIOgsyrVmrzasJiK6j",
+  "object": "credit_note",
+  "amount": 1190,
+  "amount_shipping": 0,
+  "created": 1797527436,
+  "currency": "eur",
+  "customer": "cus_VpMwLtd5xwQ2CV",
+  "customer_account": null,
+  "customer_balance_transaction": "cbtxn_1UniCPRIOgsyrVmrswyFtsvO",
+  "discount_amount": 0,
+  "discount_amounts": [],
+  "effective_at": 1797527436,
+  "invoice": "in_1UniCJRIOgsyrVmrtVOoYQT2",
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['credit_note_lines']"
+  },
+  "livemode": false,
+  "memo": null,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180942:credit_note_balance_custom"
+  },
+  "number": "INV-9680-CN-01",
+  "out_of_band_amount": null,
+  "pdf": "https://pay.stripe.com/redacted",
+  "post_payment_amount": 1190,
+  "pre_payment_amount": 0,
+  "pretax_credit_amounts": [],
+  "reason": "product_unsatisfactory",
+  "refunds": [],
+  "shipping_cost": null,
+  "status": "issued",
+  "subtotal": 1000,
+  "subtotal_excluding_tax": 1000,
+  "total": 1190,
+  "total_excluding_tax": 1000,
+  "total_taxes": [
+   {
+    "amount": 190,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 1000,
+    "type": "tax_rate_details"
+   }
+  ],
+  "type": "post_payment",
+  "voided_at": null,
+  "account_name": "Example Test Account"
+ },
+ "credit_note_lines": [
+  {
+   "id": "cnli_1UniCPRIOgsyrVmrR6ojD6fF",
+   "object": "credit_note_line_item",
+   "amount": 1000,
+   "description": "Kulanz",
+   "discount_amount": 0,
+   "discount_amounts": [],
+   "livemode": false,
+   "metadata": null,
+   "pretax_credit_amounts": [],
+   "quantity": 1,
+   "tax_rates": [
+    {
+     "id": "txr_1UniBXRIOgsyrVmrs4WoB5IN",
+     "object": "tax_rate",
+     "active": true,
+     "country": "DE",
+     "created": 1797527383,
+     "description": null,
+     "display_name": "USt",
+     "effective_percentage": 19.0,
+     "flat_amount": null,
+     "inclusive": false,
+     "jurisdiction": "DE",
+     "jurisdiction_level": null,
+     "livemode": false,
+     "metadata": {
+      "stripe_xrechnung_fixture": "20261217180942"
+     },
+     "percentage": 19.0,
+     "rate_type": "percentage",
+     "state": null,
+     "tax_type": "vat"
+    }
+   ],
+   "taxes": [
+    {
+     "amount": 190,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1UniBXRIOgsyrVmrs4WoB5IN"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 1000,
+     "type": "tax_rate_details"
+    }
+   ],
+   "type": "custom_line_item",
+   "unit_amount": 1000,
+   "unit_amount_decimal": "1000"
+  }
+ ],
+ "scenario": "credit_note_balance_custom"
+}

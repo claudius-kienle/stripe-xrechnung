@@ -1,0 +1,251 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni6wRIOgsyrVmrRGP24M66",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 25000,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 25000,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "send_invoice",
+  "created": 1797527098,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMqtOOoSqFXgc",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Amsterdam",
+   "country": "NL",
+   "line1": "Voorbeeldstraat 1",
+   "line2": null,
+   "postal_code": "1011 AB",
+   "state": null
+  },
+  "customer_email": "rechnung+reverse_charge_customer_flag@example.org",
+  "customer_name": "Voorbeeld BV",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "reverse",
+  "customer_tax_ids": [
+   {
+    "type": "eu_vat",
+    "value": "NL004495445B01"
+   }
+  ],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni6wRIOgsyrVmrWcH0U8eX",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797527098,
+    "description": null,
+    "display_name": "Reverse Charge",
+    "effective_percentage": 0.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248",
+     "vat_category": "AE"
+    },
+    "percentage": 0.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1798736698,
+  "effective_at": 1797527100,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:reverse_charge_customer_flag"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9664",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527098,
+  "period_start": 1797527098,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527100,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 25000,
+  "subtotal_excluding_tax": 25000,
+  "test_clock": null,
+  "total": 25000,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 25000,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [],
+  "webhooks_delivered_at": 1797527099
+ },
+ "lines": [
+  {
+   "id": "il_1Uni6xRIOgsyrVmrRha98yQR",
+   "object": "line_item",
+   "amount": 25000,
+   "currency": "eur",
+   "description": "Lizenz",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni6wRIOgsyrVmrRGP24M66",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:reverse_charge_customer_flag"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni6xRIOgsyrVmrefSjH9lc",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527099,
+    "start": 1797527099
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni6xRIOgsyrVmrKND8rjcp",
+     "product": "prod_VpMnH82uIwPbp7"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "25000"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 25000,
+   "taxes": []
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMqtOOoSqFXgc",
+  "object": "customer",
+  "address": {
+   "city": "Amsterdam",
+   "country": "NL",
+   "line1": "Voorbeeldstraat 1",
+   "line2": null,
+   "postal_code": "1011 AB",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527097,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+reverse_charge_customer_flag@example.org",
+  "invoice_prefix": "XCMPQOE9",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:reverse_charge_customer_flag"
+  },
+  "name": "Voorbeeld BV",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "reverse",
+  "test_clock": null
+ },
+ "tax_rates": {},
+ "discounts": {},
+ "products": {
+  "prod_VpMnH82uIwPbp7": {
+   "id": "prod_VpMnH82uIwPbp7",
+   "name": "Lizenz",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "reverse_charge_customer_flag"
+}

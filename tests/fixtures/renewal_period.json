@@ -1,0 +1,293 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni5wRIOgsyrVmrmqGYLfJv",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 3451,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 3451,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": true,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "subscription_cycle",
+  "collection_method": "send_invoice",
+  "created": 1800205428,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMpLTlWOy053I",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+renewal_period@example.org",
+  "customer_name": "Schule mit Verlängerung",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797526968,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1802624628,
+  "effective_at": 1800205488,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {},
+  "next_payment_attempt": null,
+  "number": "INV-9657",
+  "on_behalf_of": null,
+  "parent": {
+   "quote_details": null,
+   "subscription_details": {
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248:renewal_period"
+    },
+    "subscription": "sub_1Uni5qRIOgsyrVmrpHntVIiz"
+   },
+   "type": "subscription_details"
+  },
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1800205428,
+  "period_start": 1797527028,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": null,
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1800205488,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 2900,
+  "subtotal_excluding_tax": 2900,
+  "test_clock": "clock_1Uni5oRIOgsyrVmrSAMXjPoZ",
+  "total": 3451,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 2900,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 551,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 2900,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1800205428
+ },
+ "lines": [
+  {
+   "id": "il_1UywroRIOgsyrVmrTa634bAu",
+   "object": "line_item",
+   "amount": 2900,
+   "currency": "eur",
+   "description": "1 × Abo Monat (zu €29.00 / Monat)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni5wRIOgsyrVmrmqGYLfJv",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:renewal_period"
+   },
+   "parent": {
+    "invoice_item_details": null,
+    "subscription_item_details": {
+     "invoice_item": null,
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": "sub_1Uni5qRIOgsyrVmrpHntVIiz",
+     "subscription_item": "si_VpMpowFrOCckTr"
+    },
+    "type": "subscription_item_details"
+   },
+   "period": {
+    "end": 1802883828,
+    "start": 1800205428
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni5pRIOgsyrVmrTJqW8eed",
+     "product": "prod_VpMo6atg6s12W6"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "2900"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 2900,
+   "taxes": [
+    {
+     "amount": 551,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 2900,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMpLTlWOy053I",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527028,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+renewal_period@example.org",
+  "invoice_prefix": "DVGD0OHM",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:renewal_period"
+  },
+  "name": "Schule mit Verlängerung",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": "clock_1Uni5oRIOgsyrVmrSAMXjPoZ"
+ },
+ "tax_rates": {
+  "txr_1Uni4qRIOgsyrVmrtI5FyWJR": {
+   "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797526968,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMo6atg6s12W6": {
+   "id": "prod_VpMo6atg6s12W6",
+   "name": "Abo Monat",
+   "description": null,
+   "unit_label": null,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   }
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "renewal_period"
+}

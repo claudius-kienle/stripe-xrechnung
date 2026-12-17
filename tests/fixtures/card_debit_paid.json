@@ -1,0 +1,302 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni5LRIOgsyrVmrHTLfEOuD",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 6902,
+  "amount_overpaid": 0,
+  "amount_paid": 6902,
+  "amount_remaining": 0,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 1,
+  "attempted": true,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "subscription_create",
+  "collection_method": "charge_automatically",
+  "created": 1797526999,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMopgbTcbqF1g",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+card_debit_paid@example.org",
+  "customer_name": "Berufsschule Süd",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797526968,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": null,
+  "effective_at": 1797526999,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {},
+  "next_payment_attempt": null,
+  "number": "INV-9653",
+  "on_behalf_of": null,
+  "parent": {
+   "quote_details": null,
+   "subscription_details": {
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248:card_debit_paid"
+    },
+    "subscription": "sub_1Uni5KRIOgsyrVmrKLEo30ii"
+   },
+   "type": "subscription_details"
+  },
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797526998,
+  "period_start": 1797526998,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": null,
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "paid",
+  "status_transitions": {
+   "finalized_at": 1797526999,
+   "marked_uncollectible_at": null,
+   "paid_at": 1797526998,
+   "voided_at": null
+  },
+  "subtotal": 5800,
+  "subtotal_excluding_tax": 5800,
+  "test_clock": null,
+  "total": 6902,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 5800,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 1102,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 5800,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": null
+ },
+ "lines": [
+  {
+   "id": "il_1Uni5KRIOgsyrVmrKN1Kb3Up",
+   "object": "line_item",
+   "amount": 5800,
+   "currency": "eur",
+   "description": "2 × Abo Monat (zu €29.00 / Monat)",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni5LRIOgsyrVmrHTLfEOuD",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:card_debit_paid"
+   },
+   "parent": {
+    "invoice_item_details": null,
+    "subscription_item_details": {
+     "invoice_item": null,
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": "sub_1Uni5KRIOgsyrVmrKLEo30ii",
+     "subscription_item": "si_VpMoal6rjvwgN8"
+    },
+    "type": "subscription_item_details"
+   },
+   "period": {
+    "end": 1800205398,
+    "start": 1797526998
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni5KRIOgsyrVmrmnDZfnSb",
+     "product": "prod_VpMo6atg6s12W6"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "2900"
+   },
+   "quantity": 2,
+   "quantity_decimal": "2",
+   "subtotal": 5800,
+   "taxes": [
+    {
+     "amount": 1102,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 5800,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMopgbTcbqF1g",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797526996,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+card_debit_paid@example.org",
+  "invoice_prefix": "ZADM3OKH",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": "pm_1Uni5JRIOgsyrVmr8qZbk76X",
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:card_debit_paid"
+  },
+  "name": "Berufsschule Süd",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1Uni4qRIOgsyrVmrtI5FyWJR": {
+   "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797526968,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMo6atg6s12W6": {
+   "id": "prod_VpMo6atg6s12W6",
+   "name": "Abo Monat",
+   "description": null,
+   "unit_label": null,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   }
+  }
+ },
+ "payment": {
+  "payment_method": {
+   "id": "pm_1Uni5JRIOgsyrVmr8qZbk76X",
+   "type": "card",
+   "card": {
+    "brand": "visa",
+    "funding": "debit",
+    "last4": "5556"
+   },
+   "holder_name": null
+  },
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": "card"
+ },
+ "pdf": null,
+ "scenario": "card_debit_paid"
+}

@@ -1,0 +1,6738 @@
+{
+ "format": 1,
+ "api_version": "2026-11-18.endive",
+ "kind": "invoice",
+ "invoice": {
+  "id": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+  "object": "invoice",
+  "account_country": "DE",
+  "account_name": "Example Test Account",
+  "account_tax_ids": null,
+  "amount_due": 18992,
+  "amount_overpaid": 0,
+  "amount_paid": 0,
+  "amount_remaining": 18992,
+  "amount_shipping": 0,
+  "application": null,
+  "attempt_count": 0,
+  "attempted": false,
+  "auto_advance": false,
+  "automatic_tax": {
+   "disabled_reason": null,
+   "enabled": false,
+   "liability": null,
+   "provider": null,
+   "status": null
+  },
+  "automatically_finalizes_at": null,
+  "billing_reason": "manual",
+  "collection_method": "send_invoice",
+  "created": 1797527178,
+  "currency": "eur",
+  "custom_fields": null,
+  "customer": "cus_VpMrdXFwMZN9qb",
+  "customer_account": null,
+  "customer_address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "customer_email": "rechnung+many_lines@example.org",
+  "customer_name": "Schule mit vielen Positionen",
+  "customer_phone": null,
+  "customer_shipping": null,
+  "customer_tax_exempt": "none",
+  "customer_tax_ids": [],
+  "default_payment_method": null,
+  "default_source": null,
+  "default_tax_rates": [
+   {
+    "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+    "object": "tax_rate",
+    "active": true,
+    "country": "DE",
+    "created": 1797526968,
+    "description": null,
+    "display_name": "USt",
+    "effective_percentage": 19.0,
+    "flat_amount": null,
+    "inclusive": false,
+    "jurisdiction": "DE",
+    "jurisdiction_level": null,
+    "livemode": false,
+    "metadata": {
+     "stripe_xrechnung_fixture": "20261217180248"
+    },
+    "percentage": 19.0,
+    "rate_type": "percentage",
+    "state": null,
+    "tax_type": "vat"
+   }
+  ],
+  "description": null,
+  "discounts": [],
+  "due_date": 1798736778,
+  "effective_at": 1797527250,
+  "ending_balance": 0,
+  "footer": null,
+  "from_invoice": null,
+  "hosted_invoice_url": "https://invoice.stripe.com/redacted",
+  "invoice_pdf": "https://pay.stripe.com/redacted",
+  "issuer": {
+   "type": "self"
+  },
+  "last_finalization_error": null,
+  "latest_revision": null,
+  "lines": {
+   "object": "list",
+   "data": [],
+   "has_more": true,
+   "note": "see bundle['lines']"
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:many_lines"
+  },
+  "next_payment_attempt": null,
+  "number": "INV-9672",
+  "on_behalf_of": null,
+  "parent": null,
+  "payment_settings": {
+   "default_mandate": null,
+   "payment_method_options": null,
+   "payment_method_types": null
+  },
+  "period_end": 1797527178,
+  "period_start": 1797527178,
+  "post_payment_credit_notes_amount": 0,
+  "pre_payment_credit_notes_amount": 0,
+  "receipt_number": null,
+  "rendering": {
+   "amount_tax_display": null,
+   "pdf": {
+    "page_size": "letter"
+   },
+   "template": null,
+   "template_version": null
+  },
+  "shipping_cost": null,
+  "shipping_details": null,
+  "starting_balance": 0,
+  "statement_descriptor": null,
+  "status": "open",
+  "status_transitions": {
+   "finalized_at": 1797527250,
+   "marked_uncollectible_at": null,
+   "paid_at": null,
+   "voided_at": null
+  },
+  "subtotal": 15960,
+  "subtotal_excluding_tax": 15960,
+  "test_clock": null,
+  "total": 18992,
+  "total_discount_amounts": [],
+  "total_excluding_tax": 15960,
+  "total_pretax_credit_amounts": [],
+  "total_taxes": [
+   {
+    "amount": 3032,
+    "tax_behavior": "exclusive",
+    "tax_rate_details": {
+     "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+    },
+    "taxability_reason": "not_available",
+    "taxable_amount": 15960,
+    "type": "tax_rate_details"
+   }
+  ],
+  "webhooks_delivered_at": 1797527179
+ },
+ "lines": [
+  {
+   "id": "il_1Uni9NRIOgsyrVmrAZJDtlWl",
+   "object": "line_item",
+   "amount": 204,
+   "currency": "eur",
+   "description": "Position 105",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9NRIOgsyrVmr3TDUSKH5",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527249,
+    "start": 1797527249
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9NRIOgsyrVmr0I48OLRv",
+     "product": "prod_VpMtlWyi2rFgDK"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "204"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 204,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 204,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9MRIOgsyrVmrFC8KkRvx",
+   "object": "line_item",
+   "amount": 203,
+   "currency": "eur",
+   "description": "Position 104",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9MRIOgsyrVmrae4tCykU",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527248,
+    "start": 1797527248
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9MRIOgsyrVmrvypyLohv",
+     "product": "prod_VpMtDUJYJvYeYh"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "203"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 203,
+   "taxes": [
+    {
+     "amount": 39,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 203,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9LRIOgsyrVmrSbmfVhcz",
+   "object": "line_item",
+   "amount": 202,
+   "currency": "eur",
+   "description": "Position 103",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9LRIOgsyrVmrEM7NNw1X",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527247,
+    "start": 1797527247
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9MRIOgsyrVmriMnanOIW",
+     "product": "prod_VpMtH5aeJCPzsc"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "202"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 202,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 202,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9LRIOgsyrVmrhuAogTia",
+   "object": "line_item",
+   "amount": 201,
+   "currency": "eur",
+   "description": "Position 102",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9LRIOgsyrVmr8Clvas33",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527247,
+    "start": 1797527247
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9LRIOgsyrVmr6k42vyO9",
+     "product": "prod_VpMtlh63WR2Qfv"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "201"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 201,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 201,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9KRIOgsyrVmrohffymF1",
+   "object": "line_item",
+   "amount": 200,
+   "currency": "eur",
+   "description": "Position 101",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9KRIOgsyrVmrJMAcCwhl",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527246,
+    "start": 1797527246
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9KRIOgsyrVmrDvmjFb9g",
+     "product": "prod_VpMtti5hp1wpF2"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "200"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 200,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 200,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9JRIOgsyrVmrNztzpzCq",
+   "object": "line_item",
+   "amount": 199,
+   "currency": "eur",
+   "description": "Position 100",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9JRIOgsyrVmrmXzqFOwg",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527245,
+    "start": 1797527245
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9JRIOgsyrVmrlix6L1LB",
+     "product": "prod_VpMtHR185NwdkT"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "199"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 199,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 199,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9IRIOgsyrVmrvujSTtTS",
+   "object": "line_item",
+   "amount": 198,
+   "currency": "eur",
+   "description": "Position 99",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9IRIOgsyrVmrrPWgI99R",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527244,
+    "start": 1797527244
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9IRIOgsyrVmrhwGKlvFO",
+     "product": "prod_VpMtAkcumkg3Bf"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "198"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 198,
+   "taxes": [
+    {
+     "amount": 38,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 198,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9IRIOgsyrVmrgXgAJXYj",
+   "object": "line_item",
+   "amount": 197,
+   "currency": "eur",
+   "description": "Position 98",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9IRIOgsyrVmrqXLB2ZQg",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527244,
+    "start": 1797527244
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9IRIOgsyrVmrgovPmEe4",
+     "product": "prod_VpMtvuHsYmBPBA"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "197"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 197,
+   "taxes": [
+    {
+     "amount": 37,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 197,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9HRIOgsyrVmrnDOMxjG2",
+   "object": "line_item",
+   "amount": 196,
+   "currency": "eur",
+   "description": "Position 97",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9HRIOgsyrVmryg2v20Wb",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527243,
+    "start": 1797527243
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9HRIOgsyrVmrke70df1j",
+     "product": "prod_VpMtJYMj6yDb4o"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "196"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 196,
+   "taxes": [
+    {
+     "amount": 37,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 196,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9GRIOgsyrVmrMuomHiJf",
+   "object": "line_item",
+   "amount": 195,
+   "currency": "eur",
+   "description": "Position 96",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9GRIOgsyrVmrLVuzWIXa",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527242,
+    "start": 1797527242
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9GRIOgsyrVmrAb6xOVAx",
+     "product": "prod_VpMtxj815cswsG"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "195"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 195,
+   "taxes": [
+    {
+     "amount": 37,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 195,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9FRIOgsyrVmrMxabIxxz",
+   "object": "line_item",
+   "amount": 194,
+   "currency": "eur",
+   "description": "Position 95",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9FRIOgsyrVmrjgnvfuDu",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527241,
+    "start": 1797527241
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9FRIOgsyrVmrZGON8uPQ",
+     "product": "prod_VpMtg2RQDXMyHY"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "194"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 194,
+   "taxes": [
+    {
+     "amount": 37,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 194,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9FRIOgsyrVmreNsKDcG2",
+   "object": "line_item",
+   "amount": 193,
+   "currency": "eur",
+   "description": "Position 94",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9FRIOgsyrVmrMLMmnCya",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527241,
+    "start": 1797527241
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9FRIOgsyrVmrqano23cJ",
+     "product": "prod_VpMt3leJoEbFWX"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "193"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 193,
+   "taxes": [
+    {
+     "amount": 37,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 193,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9ERIOgsyrVmrVhbF6yT1",
+   "object": "line_item",
+   "amount": 192,
+   "currency": "eur",
+   "description": "Position 93",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9ERIOgsyrVmrkDvleGBf",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527240,
+    "start": 1797527240
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9ERIOgsyrVmrVmiTIGMi",
+     "product": "prod_VpMthODb8iK7SB"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "192"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 192,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 192,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9DRIOgsyrVmrt18BTALC",
+   "object": "line_item",
+   "amount": 191,
+   "currency": "eur",
+   "description": "Position 92",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9DRIOgsyrVmr95R9u5TW",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527239,
+    "start": 1797527239
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9DRIOgsyrVmrU30ioBB5",
+     "product": "prod_VpMsN38P0lbNe8"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "191"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 191,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 191,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9DRIOgsyrVmrdwlkiCgn",
+   "object": "line_item",
+   "amount": 190,
+   "currency": "eur",
+   "description": "Position 91",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9DRIOgsyrVmrxRQoifxa",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527239,
+    "start": 1797527239
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9DRIOgsyrVmroQdNrl6t",
+     "product": "prod_VpMsMvgayzDi00"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "190"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 190,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 190,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9CRIOgsyrVmrhiaC0i0Y",
+   "object": "line_item",
+   "amount": 189,
+   "currency": "eur",
+   "description": "Position 90",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9CRIOgsyrVmr9hle623F",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527238,
+    "start": 1797527238
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9CRIOgsyrVmr0WU15xm6",
+     "product": "prod_VpMsZGAXHgqpKy"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "189"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 189,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 189,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9BRIOgsyrVmrExuJ8Rjb",
+   "object": "line_item",
+   "amount": 188,
+   "currency": "eur",
+   "description": "Position 89",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9BRIOgsyrVmrTcUqq9ti",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527237,
+    "start": 1797527237
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9BRIOgsyrVmrDbtulEFT",
+     "product": "prod_VpMsSJB2H1N4tv"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "188"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 188,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 188,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9BRIOgsyrVmrR4KF16Ha",
+   "object": "line_item",
+   "amount": 187,
+   "currency": "eur",
+   "description": "Position 88",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9BRIOgsyrVmruMm5PTu0",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527237,
+    "start": 1797527237
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9BRIOgsyrVmrHuf7k3xI",
+     "product": "prod_VpMsbi6VPAADHb"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "187"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 187,
+   "taxes": [
+    {
+     "amount": 36,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 187,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni9ARIOgsyrVmrCkULfvft",
+   "object": "line_item",
+   "amount": 186,
+   "currency": "eur",
+   "description": "Position 87",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni9ARIOgsyrVmrgGb9TGQx",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527236,
+    "start": 1797527236
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni9ARIOgsyrVmrojaEBLIj",
+     "product": "prod_VpMsXz2b4K3So0"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "186"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 186,
+   "taxes": [
+    {
+     "amount": 35,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 186,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni99RIOgsyrVmrouSTSFyt",
+   "object": "line_item",
+   "amount": 185,
+   "currency": "eur",
+   "description": "Position 86",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni99RIOgsyrVmrsmSeYK9X",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527235,
+    "start": 1797527235
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni99RIOgsyrVmrjscip6pL",
+     "product": "prod_VpMssfvi8wu3D3"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "185"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 185,
+   "taxes": [
+    {
+     "amount": 35,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 185,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni99RIOgsyrVmrzjY0OoS4",
+   "object": "line_item",
+   "amount": 184,
+   "currency": "eur",
+   "description": "Position 85",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni99RIOgsyrVmrxqhNgtqN",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527235,
+    "start": 1797527235
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni99RIOgsyrVmr0SbjA82B",
+     "product": "prod_VpMsEwQTrSYBfD"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "184"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 184,
+   "taxes": [
+    {
+     "amount": 35,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 184,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni98RIOgsyrVmr88q8Zv6P",
+   "object": "line_item",
+   "amount": 183,
+   "currency": "eur",
+   "description": "Position 84",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni98RIOgsyrVmrFYkXcimu",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527234,
+    "start": 1797527234
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni98RIOgsyrVmrUSX4MIMX",
+     "product": "prod_VpMsfdqAupQZXm"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "183"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 183,
+   "taxes": [
+    {
+     "amount": 35,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 183,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni97RIOgsyrVmrPZ69yrJZ",
+   "object": "line_item",
+   "amount": 182,
+   "currency": "eur",
+   "description": "Position 83",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni97RIOgsyrVmrJ6lqVFXg",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527233,
+    "start": 1797527233
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni97RIOgsyrVmrRouY19rQ",
+     "product": "prod_VpMs05l53Hi8b2"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "182"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 182,
+   "taxes": [
+    {
+     "amount": 35,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 182,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni96RIOgsyrVmr30Vjdez5",
+   "object": "line_item",
+   "amount": 181,
+   "currency": "eur",
+   "description": "Position 82",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni96RIOgsyrVmrgTHiLkO8",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527232,
+    "start": 1797527232
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni96RIOgsyrVmrBfxAMXaw",
+     "product": "prod_VpMsfy5NVqPO8F"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "181"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 181,
+   "taxes": [
+    {
+     "amount": 34,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 181,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni95RIOgsyrVmrsgOUNEFL",
+   "object": "line_item",
+   "amount": 180,
+   "currency": "eur",
+   "description": "Position 81",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni95RIOgsyrVmrWxn5G0Nx",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527231,
+    "start": 1797527231
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni95RIOgsyrVmrg0EGNRLI",
+     "product": "prod_VpMsirWPnNbABr"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "180"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 180,
+   "taxes": [
+    {
+     "amount": 34,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 180,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni95RIOgsyrVmrNr0aVntJ",
+   "object": "line_item",
+   "amount": 179,
+   "currency": "eur",
+   "description": "Position 80",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni95RIOgsyrVmrrtRlg4Dh",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527231,
+    "start": 1797527231
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni95RIOgsyrVmrlIeqlXMr",
+     "product": "prod_VpMs703bPRjYR3"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "179"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 179,
+   "taxes": [
+    {
+     "amount": 34,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 179,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni94RIOgsyrVmrLFjqpXKQ",
+   "object": "line_item",
+   "amount": 178,
+   "currency": "eur",
+   "description": "Position 79",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni94RIOgsyrVmrzrpI5PEO",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527230,
+    "start": 1797527230
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni94RIOgsyrVmrQH1wWWF9",
+     "product": "prod_VpMsr8WcpunoCH"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "178"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 178,
+   "taxes": [
+    {
+     "amount": 34,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 178,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni93RIOgsyrVmrWFqnXQor",
+   "object": "line_item",
+   "amount": 177,
+   "currency": "eur",
+   "description": "Position 78",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni93RIOgsyrVmrlTscaLS8",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527229,
+    "start": 1797527229
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni93RIOgsyrVmrGOLYSaEs",
+     "product": "prod_VpMsqOVSDFEXOV"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "177"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 177,
+   "taxes": [
+    {
+     "amount": 34,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 177,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni93RIOgsyrVmrmLWHo0Mj",
+   "object": "line_item",
+   "amount": 176,
+   "currency": "eur",
+   "description": "Position 77",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni93RIOgsyrVmrxeGWE0gV",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527229,
+    "start": 1797527229
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni93RIOgsyrVmrtR5IXuUz",
+     "product": "prod_VpMs6rkyrKCxJS"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "176"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 176,
+   "taxes": [
+    {
+     "amount": 33,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 176,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni92RIOgsyrVmrVqi5WqMT",
+   "object": "line_item",
+   "amount": 175,
+   "currency": "eur",
+   "description": "Position 76",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni92RIOgsyrVmrC2QkwLdX",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527228,
+    "start": 1797527228
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni92RIOgsyrVmrP2o0NIyT",
+     "product": "prod_VpMslnR4FGPQDd"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "175"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 175,
+   "taxes": [
+    {
+     "amount": 33,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 175,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni91RIOgsyrVmrj3cnl402",
+   "object": "line_item",
+   "amount": 174,
+   "currency": "eur",
+   "description": "Position 75",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni91RIOgsyrVmrLX6tMMLt",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527227,
+    "start": 1797527227
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni91RIOgsyrVmrLaeIqK7A",
+     "product": "prod_VpMsFbP30Qbjko"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "174"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 174,
+   "taxes": [
+    {
+     "amount": 33,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 174,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni91RIOgsyrVmrTOrEKMYv",
+   "object": "line_item",
+   "amount": 173,
+   "currency": "eur",
+   "description": "Position 74",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni91RIOgsyrVmr3KwNjvcW",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527227,
+    "start": 1797527227
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni91RIOgsyrVmrO59yUEez",
+     "product": "prod_VpMsOpGzSrud4Y"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "173"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 173,
+   "taxes": [
+    {
+     "amount": 33,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 173,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni90RIOgsyrVmrejGWBj0R",
+   "object": "line_item",
+   "amount": 172,
+   "currency": "eur",
+   "description": "Position 73",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni90RIOgsyrVmrYjlEppvc",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527226,
+    "start": 1797527226
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni90RIOgsyrVmrFO3FhEuy",
+     "product": "prod_VpMsdg3gCLwD1n"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "172"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 172,
+   "taxes": [
+    {
+     "amount": 33,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 172,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8zRIOgsyrVmrH9Mt7rI4",
+   "object": "line_item",
+   "amount": 171,
+   "currency": "eur",
+   "description": "Position 72",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8zRIOgsyrVmrXoRJ0JbS",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527225,
+    "start": 1797527225
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8zRIOgsyrVmrPllEl5u8",
+     "product": "prod_VpMsu73rnM3KsB"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "171"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 171,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 171,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8zRIOgsyrVmrGKgyG19R",
+   "object": "line_item",
+   "amount": 170,
+   "currency": "eur",
+   "description": "Position 71",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8zRIOgsyrVmrOgyFJj5m",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527225,
+    "start": 1797527225
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8zRIOgsyrVmrqKUIW36Q",
+     "product": "prod_VpMsWtfodNqk7Z"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "170"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 170,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 170,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8yRIOgsyrVmrb4kjOFyJ",
+   "object": "line_item",
+   "amount": 169,
+   "currency": "eur",
+   "description": "Position 70",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8yRIOgsyrVmrkaCmtFAG",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527224,
+    "start": 1797527224
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8yRIOgsyrVmrT7YpXi29",
+     "product": "prod_VpMs8FSzWPQk40"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "169"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 169,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 169,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8xRIOgsyrVmrwJjDSJsD",
+   "object": "line_item",
+   "amount": 168,
+   "currency": "eur",
+   "description": "Position 69",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8xRIOgsyrVmrF9MN67BU",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527223,
+    "start": 1797527223
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8xRIOgsyrVmr7oxP9bJE",
+     "product": "prod_VpMs0gKdqKP0pp"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "168"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 168,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 168,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8xRIOgsyrVmrPCAseZAb",
+   "object": "line_item",
+   "amount": 167,
+   "currency": "eur",
+   "description": "Position 68",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8xRIOgsyrVmr9wftJJ3E",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527223,
+    "start": 1797527223
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8xRIOgsyrVmr4L9ENejS",
+     "product": "prod_VpMsN0teHEEMcq"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "167"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 167,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 167,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8wRIOgsyrVmram9NLM1b",
+   "object": "line_item",
+   "amount": 166,
+   "currency": "eur",
+   "description": "Position 67",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8wRIOgsyrVmrCr1TaFJO",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527222,
+    "start": 1797527222
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8wRIOgsyrVmrrsuc2KrS",
+     "product": "prod_VpMsVTmfkpfRUa"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "166"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 166,
+   "taxes": [
+    {
+     "amount": 32,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 166,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8vRIOgsyrVmrCS0743fs",
+   "object": "line_item",
+   "amount": 165,
+   "currency": "eur",
+   "description": "Position 66",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8vRIOgsyrVmr20ieNvrO",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527221,
+    "start": 1797527221
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8vRIOgsyrVmrnL4CDFAZ",
+     "product": "prod_VpMsnOCGzhdNDC"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "165"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 165,
+   "taxes": [
+    {
+     "amount": 31,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 165,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8vRIOgsyrVmrtAzyocTQ",
+   "object": "line_item",
+   "amount": 164,
+   "currency": "eur",
+   "description": "Position 65",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8vRIOgsyrVmra4wIDjiX",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527221,
+    "start": 1797527221
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8vRIOgsyrVmrG8QrL0VQ",
+     "product": "prod_VpMswHRkcvsoDq"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "164"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 164,
+   "taxes": [
+    {
+     "amount": 31,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 164,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8uRIOgsyrVmrqgfyOcqc",
+   "object": "line_item",
+   "amount": 163,
+   "currency": "eur",
+   "description": "Position 64",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8uRIOgsyrVmrDFgdrqVR",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527220,
+    "start": 1797527220
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8uRIOgsyrVmrlBZEy3IF",
+     "product": "prod_VpMsrwpcUsQ1Kc"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "163"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 163,
+   "taxes": [
+    {
+     "amount": 31,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 163,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8tRIOgsyrVmrPP3HZxRL",
+   "object": "line_item",
+   "amount": 162,
+   "currency": "eur",
+   "description": "Position 63",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8tRIOgsyrVmrU5aq8rCQ",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527219,
+    "start": 1797527219
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8tRIOgsyrVmr8aRL9XN5",
+     "product": "prod_VpMsFb5Drj8nYG"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "162"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 162,
+   "taxes": [
+    {
+     "amount": 31,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 162,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8tRIOgsyrVmrXDywWZyZ",
+   "object": "line_item",
+   "amount": 161,
+   "currency": "eur",
+   "description": "Position 62",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8tRIOgsyrVmrl7EdccoN",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527219,
+    "start": 1797527219
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8tRIOgsyrVmr86jUXIqS",
+     "product": "prod_VpMsP1dIaUU716"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "161"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 161,
+   "taxes": [
+    {
+     "amount": 31,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 161,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8sRIOgsyrVmrd6sAq9AG",
+   "object": "line_item",
+   "amount": 160,
+   "currency": "eur",
+   "description": "Position 61",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8sRIOgsyrVmrvZCrcJcA",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527218,
+    "start": 1797527218
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8sRIOgsyrVmraosh3EL7",
+     "product": "prod_VpMsHbDLUa6B7e"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "160"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 160,
+   "taxes": [
+    {
+     "amount": 30,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 160,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8rRIOgsyrVmrpxBLEPij",
+   "object": "line_item",
+   "amount": 159,
+   "currency": "eur",
+   "description": "Position 60",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8rRIOgsyrVmrkjGD0SwR",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527217,
+    "start": 1797527217
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8rRIOgsyrVmrRtNZ7wLu",
+     "product": "prod_VpMsiE5QZ0dg8O"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "159"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 159,
+   "taxes": [
+    {
+     "amount": 30,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 159,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8qRIOgsyrVmrBWtFfLvk",
+   "object": "line_item",
+   "amount": 158,
+   "currency": "eur",
+   "description": "Position 59",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8qRIOgsyrVmr8cfF6fKw",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527216,
+    "start": 1797527216
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8qRIOgsyrVmrCKsYzx3l",
+     "product": "prod_VpMsxqIxRqy3CL"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "158"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 158,
+   "taxes": [
+    {
+     "amount": 30,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 158,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8qRIOgsyrVmrfexq6NpW",
+   "object": "line_item",
+   "amount": 157,
+   "currency": "eur",
+   "description": "Position 58",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8qRIOgsyrVmraYaXC1RT",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527216,
+    "start": 1797527216
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8qRIOgsyrVmrxZuUFJJ2",
+     "product": "prod_VpMsQD7vc3E9Ob"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "157"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 157,
+   "taxes": [
+    {
+     "amount": 30,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 157,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8pRIOgsyrVmrBTXLyqZd",
+   "object": "line_item",
+   "amount": 156,
+   "currency": "eur",
+   "description": "Position 57",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8pRIOgsyrVmr9CGa8N1p",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527215,
+    "start": 1797527215
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8pRIOgsyrVmrBkkgzFmm",
+     "product": "prod_VpMsbArcU1Z4Ci"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "156"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 156,
+   "taxes": [
+    {
+     "amount": 30,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 156,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8oRIOgsyrVmrRfzjFpX4",
+   "object": "line_item",
+   "amount": 155,
+   "currency": "eur",
+   "description": "Position 56",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8oRIOgsyrVmrZcPAdASE",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527214,
+    "start": 1797527214
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8pRIOgsyrVmr31lvsLYI",
+     "product": "prod_VpMs4Qd3hB173e"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "155"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 155,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 155,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8oRIOgsyrVmrv2i28Tlc",
+   "object": "line_item",
+   "amount": 154,
+   "currency": "eur",
+   "description": "Position 55",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8oRIOgsyrVmr5RAP7qAz",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527214,
+    "start": 1797527214
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8oRIOgsyrVmremsB3rci",
+     "product": "prod_VpMslPP8uVAi34"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "154"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 154,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 154,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8nRIOgsyrVmrPCnu3hby",
+   "object": "line_item",
+   "amount": 153,
+   "currency": "eur",
+   "description": "Position 54",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8nRIOgsyrVmrpwWfAF5i",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527213,
+    "start": 1797527213
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8nRIOgsyrVmrXdq1hN3K",
+     "product": "prod_VpMsCVtlXRTVK2"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "153"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 153,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 153,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8mRIOgsyrVmrjnfVc1h0",
+   "object": "line_item",
+   "amount": 152,
+   "currency": "eur",
+   "description": "Position 53",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8mRIOgsyrVmrpv4fVEgs",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527212,
+    "start": 1797527212
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8nRIOgsyrVmrVRe6Od1D",
+     "product": "prod_VpMsTVg2pHBwhc"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "152"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 152,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 152,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8mRIOgsyrVmrxe2QF7Hx",
+   "object": "line_item",
+   "amount": 151,
+   "currency": "eur",
+   "description": "Position 52",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8mRIOgsyrVmrJKANKbah",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527212,
+    "start": 1797527212
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8mRIOgsyrVmr0f9zisC1",
+     "product": "prod_VpMs0nBr9COWVb"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "151"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 151,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 151,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8lRIOgsyrVmrIjcuQWpU",
+   "object": "line_item",
+   "amount": 150,
+   "currency": "eur",
+   "description": "Position 51",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8lRIOgsyrVmrdxOeo8fl",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527211,
+    "start": 1797527211
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8lRIOgsyrVmrFM9QbKoc",
+     "product": "prod_VpMs4QktOWrFKR"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "150"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 150,
+   "taxes": [
+    {
+     "amount": 29,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 150,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8kRIOgsyrVmrCtEpP1kb",
+   "object": "line_item",
+   "amount": 149,
+   "currency": "eur",
+   "description": "Position 50",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8kRIOgsyrVmrUHWC3C1b",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527210,
+    "start": 1797527210
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8kRIOgsyrVmrLcUOwXfa",
+     "product": "prod_VpMsU4UW8PYwCa"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "149"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 149,
+   "taxes": [
+    {
+     "amount": 28,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 149,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8kRIOgsyrVmr96jfcZfz",
+   "object": "line_item",
+   "amount": 148,
+   "currency": "eur",
+   "description": "Position 49",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8kRIOgsyrVmrbfDxeTa3",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527210,
+    "start": 1797527210
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8kRIOgsyrVmrA13gTruV",
+     "product": "prod_VpMsbUOLWgycXw"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "148"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 148,
+   "taxes": [
+    {
+     "amount": 28,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 148,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8jRIOgsyrVmr1FByW6Nx",
+   "object": "line_item",
+   "amount": 147,
+   "currency": "eur",
+   "description": "Position 48",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8jRIOgsyrVmrQ4zMG4Pn",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527209,
+    "start": 1797527209
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8jRIOgsyrVmr9729VOZ9",
+     "product": "prod_VpMsOr96L2f5m1"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "147"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 147,
+   "taxes": [
+    {
+     "amount": 28,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 147,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8iRIOgsyrVmrdCTRxFPz",
+   "object": "line_item",
+   "amount": 146,
+   "currency": "eur",
+   "description": "Position 47",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8iRIOgsyrVmrVRfeEueq",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527208,
+    "start": 1797527208
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8iRIOgsyrVmrISbeZOKG",
+     "product": "prod_VpMsvxP4QRI4Q7"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "146"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 146,
+   "taxes": [
+    {
+     "amount": 28,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 146,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8hRIOgsyrVmrR1WHBJuw",
+   "object": "line_item",
+   "amount": 145,
+   "currency": "eur",
+   "description": "Position 46",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8hRIOgsyrVmrSHZ5eyn6",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527207,
+    "start": 1797527207
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8iRIOgsyrVmrXyEt2Kgb",
+     "product": "prod_VpMssX5UuP6ptr"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "145"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 145,
+   "taxes": [
+    {
+     "amount": 28,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 145,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8hRIOgsyrVmrVZAAErnf",
+   "object": "line_item",
+   "amount": 144,
+   "currency": "eur",
+   "description": "Position 45",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8hRIOgsyrVmrNSQv4QP2",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527207,
+    "start": 1797527207
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8hRIOgsyrVmrjnNRiuw2",
+     "product": "prod_VpMsWLYKuCb5sO"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "144"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 144,
+   "taxes": [
+    {
+     "amount": 27,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 144,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8gRIOgsyrVmrnVVeXUjq",
+   "object": "line_item",
+   "amount": 143,
+   "currency": "eur",
+   "description": "Position 44",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8gRIOgsyrVmrrcYcKbRQ",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527206,
+    "start": 1797527206
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8gRIOgsyrVmrIyoENFgw",
+     "product": "prod_VpMs7CUco3Um6O"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "143"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 143,
+   "taxes": [
+    {
+     "amount": 27,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 143,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8gRIOgsyrVmrWyCPywuN",
+   "object": "line_item",
+   "amount": 142,
+   "currency": "eur",
+   "description": "Position 43",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8gRIOgsyrVmrsbq2Vun6",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527206,
+    "start": 1797527206
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8gRIOgsyrVmrEWWKdgNy",
+     "product": "prod_VpMsTHNA0JIY7n"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "142"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 142,
+   "taxes": [
+    {
+     "amount": 27,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 142,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8fRIOgsyrVmripW7nJe6",
+   "object": "line_item",
+   "amount": 141,
+   "currency": "eur",
+   "description": "Position 42",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8fRIOgsyrVmrglcrQpeX",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527205,
+    "start": 1797527205
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8fRIOgsyrVmr7G3kr75v",
+     "product": "prod_VpMsFXmjM8DiQf"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "141"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 141,
+   "taxes": [
+    {
+     "amount": 27,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 141,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8eRIOgsyrVmr2IXL7eV6",
+   "object": "line_item",
+   "amount": 140,
+   "currency": "eur",
+   "description": "Position 41",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8eRIOgsyrVmrJZTbuAme",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527204,
+    "start": 1797527204
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8eRIOgsyrVmrPV9hnwMi",
+     "product": "prod_VpMsTBTY02iq8J"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "140"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 140,
+   "taxes": [
+    {
+     "amount": 27,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 140,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8dRIOgsyrVmrfciOkGaZ",
+   "object": "line_item",
+   "amount": 139,
+   "currency": "eur",
+   "description": "Position 40",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8dRIOgsyrVmrrUqMOVXf",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527203,
+    "start": 1797527203
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8eRIOgsyrVmrElfMqM4d",
+     "product": "prod_VpMsBhvLgx1snV"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "139"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 139,
+   "taxes": [
+    {
+     "amount": 26,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 139,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8dRIOgsyrVmridEjfCm5",
+   "object": "line_item",
+   "amount": 138,
+   "currency": "eur",
+   "description": "Position 39",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8dRIOgsyrVmrstQpRjW3",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527203,
+    "start": 1797527203
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8dRIOgsyrVmrVxiIKrjp",
+     "product": "prod_VpMsFLr2Thh6cz"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "138"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 138,
+   "taxes": [
+    {
+     "amount": 26,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 138,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8cRIOgsyrVmr3DlwLV7p",
+   "object": "line_item",
+   "amount": 137,
+   "currency": "eur",
+   "description": "Position 38",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8cRIOgsyrVmrrImKiqyx",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527202,
+    "start": 1797527202
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8cRIOgsyrVmrJNCzxwyz",
+     "product": "prod_VpMsN3LhGcyn8r"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "137"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 137,
+   "taxes": [
+    {
+     "amount": 26,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 137,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8bRIOgsyrVmrWcayVhns",
+   "object": "line_item",
+   "amount": 136,
+   "currency": "eur",
+   "description": "Position 37",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8bRIOgsyrVmre64wQ232",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527201,
+    "start": 1797527201
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8bRIOgsyrVmrXQJbSTfd",
+     "product": "prod_VpMsw3wcbiUPoO"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "136"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 136,
+   "taxes": [
+    {
+     "amount": 26,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 136,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8aRIOgsyrVmrW0EUMSVu",
+   "object": "line_item",
+   "amount": 135,
+   "currency": "eur",
+   "description": "Position 36",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8aRIOgsyrVmrwetkWYRV",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527200,
+    "start": 1797527200
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8aRIOgsyrVmrTfWWhWdN",
+     "product": "prod_VpMsrRRs8UN1Hx"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "135"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 135,
+   "taxes": [
+    {
+     "amount": 26,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 135,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8aRIOgsyrVmroBECZTEC",
+   "object": "line_item",
+   "amount": 134,
+   "currency": "eur",
+   "description": "Position 35",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8aRIOgsyrVmrBYsWQQwG",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527200,
+    "start": 1797527200
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8aRIOgsyrVmrmPLiyO2t",
+     "product": "prod_VpMsQBjQfQaHt6"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "134"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 134,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 134,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8ZRIOgsyrVmrbMHlvcBB",
+   "object": "line_item",
+   "amount": 133,
+   "currency": "eur",
+   "description": "Position 34",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8ZRIOgsyrVmrdyR5n59a",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527199,
+    "start": 1797527199
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8ZRIOgsyrVmr2rzrorUI",
+     "product": "prod_VpMsLmeqS3P5MS"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "133"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 133,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 133,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8ZRIOgsyrVmrfZDErpOn",
+   "object": "line_item",
+   "amount": 132,
+   "currency": "eur",
+   "description": "Position 33",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8ZRIOgsyrVmrkd28YIui",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527199,
+    "start": 1797527199
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8ZRIOgsyrVmraEQuaiot",
+     "product": "prod_VpMsQbBqzC8QjL"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "132"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 132,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 132,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8YRIOgsyrVmrtDUdDOgG",
+   "object": "line_item",
+   "amount": 131,
+   "currency": "eur",
+   "description": "Position 32",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8YRIOgsyrVmrmc2huAsn",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527198,
+    "start": 1797527198
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8YRIOgsyrVmrjmTbBan0",
+     "product": "prod_VpMscahDlJCALW"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "131"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 131,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 131,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8XRIOgsyrVmrkRlT3Grw",
+   "object": "line_item",
+   "amount": 130,
+   "currency": "eur",
+   "description": "Position 31",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8XRIOgsyrVmrJlzKFVXi",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527197,
+    "start": 1797527197
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8XRIOgsyrVmrLypJNg15",
+     "product": "prod_VpMsQKncBLapmV"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "130"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 130,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 130,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8XRIOgsyrVmrrlT1QBW0",
+   "object": "line_item",
+   "amount": 129,
+   "currency": "eur",
+   "description": "Position 30",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8XRIOgsyrVmrOA3u6LNg",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527197,
+    "start": 1797527197
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8XRIOgsyrVmrf1B7dxbn",
+     "product": "prod_VpMsUSUVIVA5kY"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "129"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 129,
+   "taxes": [
+    {
+     "amount": 25,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 129,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8WRIOgsyrVmr6KDa75gs",
+   "object": "line_item",
+   "amount": 128,
+   "currency": "eur",
+   "description": "Position 29",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8WRIOgsyrVmrPrNT6pl6",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527196,
+    "start": 1797527196
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8WRIOgsyrVmrd0TS9Lvm",
+     "product": "prod_VpMsb92g1VEzsf"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "128"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 128,
+   "taxes": [
+    {
+     "amount": 24,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 128,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8WRIOgsyrVmrKYSozt8b",
+   "object": "line_item",
+   "amount": 127,
+   "currency": "eur",
+   "description": "Position 28",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8WRIOgsyrVmrd5vxNkAL",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527196,
+    "start": 1797527196
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8WRIOgsyrVmrfkC3PUju",
+     "product": "prod_VpMsHdV0Grd1Ed"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "127"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 127,
+   "taxes": [
+    {
+     "amount": 24,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 127,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8VRIOgsyrVmrHJ780E9u",
+   "object": "line_item",
+   "amount": 126,
+   "currency": "eur",
+   "description": "Position 27",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8VRIOgsyrVmrTGQC7XYl",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527195,
+    "start": 1797527195
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8VRIOgsyrVmr9v7zZ5Zb",
+     "product": "prod_VpMsYm4Emd7fTx"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "126"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 126,
+   "taxes": [
+    {
+     "amount": 24,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 126,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8URIOgsyrVmr0eGQMVYJ",
+   "object": "line_item",
+   "amount": 125,
+   "currency": "eur",
+   "description": "Position 26",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8URIOgsyrVmrLqHeCbga",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527194,
+    "start": 1797527194
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8URIOgsyrVmrjWs1oQJ2",
+     "product": "prod_VpMs52tHmcQ8A0"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "125"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 125,
+   "taxes": [
+    {
+     "amount": 24,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 125,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8URIOgsyrVmrlmcpAkwh",
+   "object": "line_item",
+   "amount": 124,
+   "currency": "eur",
+   "description": "Position 25",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8URIOgsyrVmrzFaFndhd",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527194,
+    "start": 1797527194
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8URIOgsyrVmri6kdh6rN",
+     "product": "prod_VpMspz2ljUiWzf"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "124"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 124,
+   "taxes": [
+    {
+     "amount": 24,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 124,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8TRIOgsyrVmr7uANIRCA",
+   "object": "line_item",
+   "amount": 123,
+   "currency": "eur",
+   "description": "Position 24",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8TRIOgsyrVmrSaaBHP82",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527193,
+    "start": 1797527193
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8TRIOgsyrVmrMMZXKKKX",
+     "product": "prod_VpMsZQiZuuBRIa"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "123"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 123,
+   "taxes": [
+    {
+     "amount": 23,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 123,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8SRIOgsyrVmrdp9MoT67",
+   "object": "line_item",
+   "amount": 122,
+   "currency": "eur",
+   "description": "Position 23",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8SRIOgsyrVmrFOZRzfSR",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527192,
+    "start": 1797527192
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8SRIOgsyrVmrDJIRU35Y",
+     "product": "prod_VpMsFb2jsq7OCh"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "122"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 122,
+   "taxes": [
+    {
+     "amount": 23,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 122,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8SRIOgsyrVmre22XOG57",
+   "object": "line_item",
+   "amount": 121,
+   "currency": "eur",
+   "description": "Position 22",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8SRIOgsyrVmrfbEBJ485",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527192,
+    "start": 1797527192
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8SRIOgsyrVmrrZclUpn4",
+     "product": "prod_VpMsT4nvblMJ8W"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "121"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 121,
+   "taxes": [
+    {
+     "amount": 23,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 121,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8RRIOgsyrVmrUhGU5sn0",
+   "object": "line_item",
+   "amount": 120,
+   "currency": "eur",
+   "description": "Position 21",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8RRIOgsyrVmrzidU2gxH",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527191,
+    "start": 1797527191
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8RRIOgsyrVmrIvtKqyy2",
+     "product": "prod_VpMsH8GKnEpHET"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "120"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 120,
+   "taxes": [
+    {
+     "amount": 23,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 120,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8RRIOgsyrVmrNvuuTuyJ",
+   "object": "line_item",
+   "amount": 119,
+   "currency": "eur",
+   "description": "Position 20",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8RRIOgsyrVmrO9UMAeXQ",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527191,
+    "start": 1797527191
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8RRIOgsyrVmrtdt4RCxK",
+     "product": "prod_VpMs8pNb8OpPgn"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "119"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 119,
+   "taxes": [
+    {
+     "amount": 23,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 119,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8QRIOgsyrVmrguJa7HF6",
+   "object": "line_item",
+   "amount": 118,
+   "currency": "eur",
+   "description": "Position 19",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8QRIOgsyrVmrvV1c2Ryl",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527190,
+    "start": 1797527190
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8QRIOgsyrVmr5SXq7rhP",
+     "product": "prod_VpMsrG3trvHPWE"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "118"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 118,
+   "taxes": [
+    {
+     "amount": 22,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 118,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8PRIOgsyrVmrZloYUMO6",
+   "object": "line_item",
+   "amount": 117,
+   "currency": "eur",
+   "description": "Position 18",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8PRIOgsyrVmriaybVCmA",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527189,
+    "start": 1797527189
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8PRIOgsyrVmriM8Y96Zb",
+     "product": "prod_VpMsr5vFxuNrwk"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "117"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 117,
+   "taxes": [
+    {
+     "amount": 22,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 117,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8PRIOgsyrVmrekct6vP4",
+   "object": "line_item",
+   "amount": 116,
+   "currency": "eur",
+   "description": "Position 17",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8PRIOgsyrVmra1Eb91Uh",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527189,
+    "start": 1797527189
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8PRIOgsyrVmrfx0YQC0K",
+     "product": "prod_VpMs8Z0fknllSv"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "116"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 116,
+   "taxes": [
+    {
+     "amount": 22,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 116,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8ORIOgsyrVmraCY5nysp",
+   "object": "line_item",
+   "amount": 115,
+   "currency": "eur",
+   "description": "Position 16",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8ORIOgsyrVmrVhZyVKoH",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527188,
+    "start": 1797527188
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8ORIOgsyrVmrVhTdkYPW",
+     "product": "prod_VpMswArUAYcRRF"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "115"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 115,
+   "taxes": [
+    {
+     "amount": 22,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 115,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8NRIOgsyrVmrUuzXKgI4",
+   "object": "line_item",
+   "amount": 114,
+   "currency": "eur",
+   "description": "Position 15",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8NRIOgsyrVmrBoVE2YMK",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527187,
+    "start": 1797527187
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8ORIOgsyrVmrgn2EOFQe",
+     "product": "prod_VpMsNDzxiqddzr"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "114"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 114,
+   "taxes": [
+    {
+     "amount": 22,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 114,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8NRIOgsyrVmr48NFIsw6",
+   "object": "line_item",
+   "amount": 113,
+   "currency": "eur",
+   "description": "Position 14",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8NRIOgsyrVmrqJuTYadN",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527187,
+    "start": 1797527187
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8NRIOgsyrVmrfIxjPSFA",
+     "product": "prod_VpMsmejIsjZQe6"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "113"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 113,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 113,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8MRIOgsyrVmrZfbhek5i",
+   "object": "line_item",
+   "amount": 112,
+   "currency": "eur",
+   "description": "Position 13",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8MRIOgsyrVmrnov1s1y0",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527186,
+    "start": 1797527186
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8MRIOgsyrVmrfdotnV1B",
+     "product": "prod_VpMshMHJUHICjS"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "112"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 112,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 112,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8MRIOgsyrVmrPHpmXwMw",
+   "object": "line_item",
+   "amount": 111,
+   "currency": "eur",
+   "description": "Position 12",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8MRIOgsyrVmroPa8NrnF",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527186,
+    "start": 1797527186
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8MRIOgsyrVmrDV14QqyY",
+     "product": "prod_VpMslfFx4Ns4NU"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "111"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 111,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 111,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8LRIOgsyrVmr5B4xcTVo",
+   "object": "line_item",
+   "amount": 110,
+   "currency": "eur",
+   "description": "Position 11",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8LRIOgsyrVmrtNMNSW7b",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527185,
+    "start": 1797527185
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8LRIOgsyrVmrakRSYaE0",
+     "product": "prod_VpMsnP94N6RJVd"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "110"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 110,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 110,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8KRIOgsyrVmrAYNanZJ3",
+   "object": "line_item",
+   "amount": 109,
+   "currency": "eur",
+   "description": "Position 10",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8KRIOgsyrVmr9fkwaoCJ",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527184,
+    "start": 1797527184
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8KRIOgsyrVmreaD3BQyw",
+     "product": "prod_VpMs1d4cANrqwF"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "109"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 109,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 109,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8JRIOgsyrVmr0bITc8Ss",
+   "object": "line_item",
+   "amount": 108,
+   "currency": "eur",
+   "description": "Position 9",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8JRIOgsyrVmr5icImUs2",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527183,
+    "start": 1797527183
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8JRIOgsyrVmrRlCoZeGY",
+     "product": "prod_VpMsRm4HLgKSuJ"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "108"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 108,
+   "taxes": [
+    {
+     "amount": 21,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 108,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8JRIOgsyrVmrWJV9SVuK",
+   "object": "line_item",
+   "amount": 107,
+   "currency": "eur",
+   "description": "Position 8",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8JRIOgsyrVmr0RvNjyNP",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527183,
+    "start": 1797527183
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8JRIOgsyrVmrlyzbkQ3G",
+     "product": "prod_VpMspRmnHsUxnu"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "107"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 107,
+   "taxes": [
+    {
+     "amount": 20,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 107,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8IRIOgsyrVmrShbAmpU6",
+   "object": "line_item",
+   "amount": 106,
+   "currency": "eur",
+   "description": "Position 7",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8IRIOgsyrVmrhCVtDR1w",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527182,
+    "start": 1797527182
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8IRIOgsyrVmrRtOrrF3b",
+     "product": "prod_VpMsYASqWScXlH"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "106"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 106,
+   "taxes": [
+    {
+     "amount": 20,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 106,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8IRIOgsyrVmr1yxl07HY",
+   "object": "line_item",
+   "amount": 105,
+   "currency": "eur",
+   "description": "Position 6",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8IRIOgsyrVmra2T1IhBh",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527182,
+    "start": 1797527182
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8IRIOgsyrVmrLoUPziZy",
+     "product": "prod_VpMsO9TFNVGlgG"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "105"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 105,
+   "taxes": [
+    {
+     "amount": 20,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 105,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8HRIOgsyrVmrKMt4oGw6",
+   "object": "line_item",
+   "amount": 104,
+   "currency": "eur",
+   "description": "Position 5",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8HRIOgsyrVmrcCT4T6g8",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527181,
+    "start": 1797527181
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8HRIOgsyrVmrD4U5dSs0",
+     "product": "prod_VpMsuWEHu7wR3T"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "104"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 104,
+   "taxes": [
+    {
+     "amount": 20,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 104,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8GRIOgsyrVmrfPsh83VS",
+   "object": "line_item",
+   "amount": 103,
+   "currency": "eur",
+   "description": "Position 4",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8GRIOgsyrVmraomlW6cR",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527180,
+    "start": 1797527180
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8GRIOgsyrVmrBauPabAu",
+     "product": "prod_VpMs1Pi3mHyWiA"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "103"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 103,
+   "taxes": [
+    {
+     "amount": 20,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 103,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8GRIOgsyrVmrknwISdCj",
+   "object": "line_item",
+   "amount": 102,
+   "currency": "eur",
+   "description": "Position 3",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8GRIOgsyrVmr4mFocjsw",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527180,
+    "start": 1797527180
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8GRIOgsyrVmrotzlWXix",
+     "product": "prod_VpMs51Tsb2O75O"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "102"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 102,
+   "taxes": [
+    {
+     "amount": 19,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 102,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8FRIOgsyrVmr3xdDMCMX",
+   "object": "line_item",
+   "amount": 101,
+   "currency": "eur",
+   "description": "Position 2",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8FRIOgsyrVmrXSsYvCuJ",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527179,
+    "start": 1797527179
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8FRIOgsyrVmr7gL6ChPl",
+     "product": "prod_VpMr9yg5CJuigO"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "101"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 101,
+   "taxes": [
+    {
+     "amount": 19,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 101,
+     "type": "tax_rate_details"
+    }
+   ]
+  },
+  {
+   "id": "il_1Uni8FRIOgsyrVmrzTpDDOS1",
+   "object": "line_item",
+   "amount": 100,
+   "currency": "eur",
+   "description": "Position 1",
+   "discount_amounts": [],
+   "discountable": true,
+   "discounts": [],
+   "invoice": "in_1Uni8ERIOgsyrVmrBoMmyCmw",
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248:many_lines"
+   },
+   "parent": {
+    "invoice_item_details": {
+     "invoice_item": "ii_1Uni8FRIOgsyrVmrC8NWBc1z",
+     "proration": false,
+     "proration_details": {
+      "credited_items": null
+     },
+     "subscription": null
+    },
+    "subscription_item_details": null,
+    "type": "invoice_item_details"
+   },
+   "period": {
+    "end": 1797527179,
+    "start": 1797527179
+   },
+   "pretax_credit_amounts": [],
+   "pricing": {
+    "price_details": {
+     "price": "price_1Uni8FRIOgsyrVmr3dfE0AUE",
+     "product": "prod_VpMrhRFAi0MPIe"
+    },
+    "type": "price_details",
+    "unit_amount_decimal": "100"
+   },
+   "quantity": 1,
+   "quantity_decimal": "1",
+   "subtotal": 100,
+   "taxes": [
+    {
+     "amount": 19,
+     "tax_behavior": "exclusive",
+     "tax_rate_details": {
+      "tax_rate": "txr_1Uni4qRIOgsyrVmrtI5FyWJR"
+     },
+     "taxability_reason": "not_available",
+     "taxable_amount": 100,
+     "type": "tax_rate_details"
+    }
+   ]
+  }
+ ],
+ "customer": {
+  "id": "cus_VpMrdXFwMZN9qb",
+  "object": "customer",
+  "address": {
+   "city": "Beispielstadt",
+   "country": "DE",
+   "line1": "Schulstraße 5",
+   "line2": null,
+   "postal_code": "54321",
+   "state": null
+  },
+  "balance": 0,
+  "created": 1797527177,
+  "currency": "eur",
+  "customer_account": null,
+  "default_source": null,
+  "delinquent": false,
+  "description": null,
+  "discount": null,
+  "email": "rechnung+many_lines@example.org",
+  "invoice_prefix": "IIST5BIL",
+  "invoice_settings": {
+   "custom_fields": null,
+   "default_payment_method": null,
+   "footer": null,
+   "rendering_options": null
+  },
+  "livemode": false,
+  "metadata": {
+   "stripe_xrechnung_fixture": "20261217180248:many_lines"
+  },
+  "name": "Schule mit vielen Positionen",
+  "phone": null,
+  "preferred_locales": [],
+  "shipping": null,
+  "tax_exempt": "none",
+  "test_clock": null
+ },
+ "tax_rates": {
+  "txr_1Uni4qRIOgsyrVmrtI5FyWJR": {
+   "id": "txr_1Uni4qRIOgsyrVmrtI5FyWJR",
+   "object": "tax_rate",
+   "active": true,
+   "country": "DE",
+   "created": 1797526968,
+   "description": null,
+   "display_name": "USt",
+   "effective_percentage": 19.0,
+   "flat_amount": null,
+   "inclusive": false,
+   "jurisdiction": "DE",
+   "jurisdiction_level": null,
+   "livemode": false,
+   "metadata": {
+    "stripe_xrechnung_fixture": "20261217180248"
+   },
+   "percentage": 19.0,
+   "rate_type": "percentage",
+   "state": null,
+   "tax_type": "vat"
+  }
+ },
+ "discounts": {},
+ "products": {
+  "prod_VpMtlWyi2rFgDK": {
+   "id": "prod_VpMtlWyi2rFgDK",
+   "name": "Position 105",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtDUJYJvYeYh": {
+   "id": "prod_VpMtDUJYJvYeYh",
+   "name": "Position 104",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtH5aeJCPzsc": {
+   "id": "prod_VpMtH5aeJCPzsc",
+   "name": "Position 103",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtlh63WR2Qfv": {
+   "id": "prod_VpMtlh63WR2Qfv",
+   "name": "Position 102",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtti5hp1wpF2": {
+   "id": "prod_VpMtti5hp1wpF2",
+   "name": "Position 101",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtHR185NwdkT": {
+   "id": "prod_VpMtHR185NwdkT",
+   "name": "Position 100",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtAkcumkg3Bf": {
+   "id": "prod_VpMtAkcumkg3Bf",
+   "name": "Position 99",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtvuHsYmBPBA": {
+   "id": "prod_VpMtvuHsYmBPBA",
+   "name": "Position 98",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtJYMj6yDb4o": {
+   "id": "prod_VpMtJYMj6yDb4o",
+   "name": "Position 97",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtxj815cswsG": {
+   "id": "prod_VpMtxj815cswsG",
+   "name": "Position 96",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMtg2RQDXMyHY": {
+   "id": "prod_VpMtg2RQDXMyHY",
+   "name": "Position 95",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMt3leJoEbFWX": {
+   "id": "prod_VpMt3leJoEbFWX",
+   "name": "Position 94",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMthODb8iK7SB": {
+   "id": "prod_VpMthODb8iK7SB",
+   "name": "Position 93",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsN38P0lbNe8": {
+   "id": "prod_VpMsN38P0lbNe8",
+   "name": "Position 92",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsMvgayzDi00": {
+   "id": "prod_VpMsMvgayzDi00",
+   "name": "Position 91",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsZGAXHgqpKy": {
+   "id": "prod_VpMsZGAXHgqpKy",
+   "name": "Position 90",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsSJB2H1N4tv": {
+   "id": "prod_VpMsSJB2H1N4tv",
+   "name": "Position 89",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsbi6VPAADHb": {
+   "id": "prod_VpMsbi6VPAADHb",
+   "name": "Position 88",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsXz2b4K3So0": {
+   "id": "prod_VpMsXz2b4K3So0",
+   "name": "Position 87",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMssfvi8wu3D3": {
+   "id": "prod_VpMssfvi8wu3D3",
+   "name": "Position 86",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsEwQTrSYBfD": {
+   "id": "prod_VpMsEwQTrSYBfD",
+   "name": "Position 85",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsfdqAupQZXm": {
+   "id": "prod_VpMsfdqAupQZXm",
+   "name": "Position 84",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs05l53Hi8b2": {
+   "id": "prod_VpMs05l53Hi8b2",
+   "name": "Position 83",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsfy5NVqPO8F": {
+   "id": "prod_VpMsfy5NVqPO8F",
+   "name": "Position 82",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsirWPnNbABr": {
+   "id": "prod_VpMsirWPnNbABr",
+   "name": "Position 81",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs703bPRjYR3": {
+   "id": "prod_VpMs703bPRjYR3",
+   "name": "Position 80",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsr8WcpunoCH": {
+   "id": "prod_VpMsr8WcpunoCH",
+   "name": "Position 79",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsqOVSDFEXOV": {
+   "id": "prod_VpMsqOVSDFEXOV",
+   "name": "Position 78",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs6rkyrKCxJS": {
+   "id": "prod_VpMs6rkyrKCxJS",
+   "name": "Position 77",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMslnR4FGPQDd": {
+   "id": "prod_VpMslnR4FGPQDd",
+   "name": "Position 76",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsFbP30Qbjko": {
+   "id": "prod_VpMsFbP30Qbjko",
+   "name": "Position 75",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsOpGzSrud4Y": {
+   "id": "prod_VpMsOpGzSrud4Y",
+   "name": "Position 74",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsdg3gCLwD1n": {
+   "id": "prod_VpMsdg3gCLwD1n",
+   "name": "Position 73",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsu73rnM3KsB": {
+   "id": "prod_VpMsu73rnM3KsB",
+   "name": "Position 72",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsWtfodNqk7Z": {
+   "id": "prod_VpMsWtfodNqk7Z",
+   "name": "Position 71",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs8FSzWPQk40": {
+   "id": "prod_VpMs8FSzWPQk40",
+   "name": "Position 70",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs0gKdqKP0pp": {
+   "id": "prod_VpMs0gKdqKP0pp",
+   "name": "Position 69",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsN0teHEEMcq": {
+   "id": "prod_VpMsN0teHEEMcq",
+   "name": "Position 68",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsVTmfkpfRUa": {
+   "id": "prod_VpMsVTmfkpfRUa",
+   "name": "Position 67",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsnOCGzhdNDC": {
+   "id": "prod_VpMsnOCGzhdNDC",
+   "name": "Position 66",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMswHRkcvsoDq": {
+   "id": "prod_VpMswHRkcvsoDq",
+   "name": "Position 65",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsrwpcUsQ1Kc": {
+   "id": "prod_VpMsrwpcUsQ1Kc",
+   "name": "Position 64",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsFb5Drj8nYG": {
+   "id": "prod_VpMsFb5Drj8nYG",
+   "name": "Position 63",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsP1dIaUU716": {
+   "id": "prod_VpMsP1dIaUU716",
+   "name": "Position 62",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsHbDLUa6B7e": {
+   "id": "prod_VpMsHbDLUa6B7e",
+   "name": "Position 61",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsiE5QZ0dg8O": {
+   "id": "prod_VpMsiE5QZ0dg8O",
+   "name": "Position 60",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsxqIxRqy3CL": {
+   "id": "prod_VpMsxqIxRqy3CL",
+   "name": "Position 59",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsQD7vc3E9Ob": {
+   "id": "prod_VpMsQD7vc3E9Ob",
+   "name": "Position 58",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsbArcU1Z4Ci": {
+   "id": "prod_VpMsbArcU1Z4Ci",
+   "name": "Position 57",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs4Qd3hB173e": {
+   "id": "prod_VpMs4Qd3hB173e",
+   "name": "Position 56",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMslPP8uVAi34": {
+   "id": "prod_VpMslPP8uVAi34",
+   "name": "Position 55",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsCVtlXRTVK2": {
+   "id": "prod_VpMsCVtlXRTVK2",
+   "name": "Position 54",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsTVg2pHBwhc": {
+   "id": "prod_VpMsTVg2pHBwhc",
+   "name": "Position 53",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs0nBr9COWVb": {
+   "id": "prod_VpMs0nBr9COWVb",
+   "name": "Position 52",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs4QktOWrFKR": {
+   "id": "prod_VpMs4QktOWrFKR",
+   "name": "Position 51",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsU4UW8PYwCa": {
+   "id": "prod_VpMsU4UW8PYwCa",
+   "name": "Position 50",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsbUOLWgycXw": {
+   "id": "prod_VpMsbUOLWgycXw",
+   "name": "Position 49",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsOr96L2f5m1": {
+   "id": "prod_VpMsOr96L2f5m1",
+   "name": "Position 48",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsvxP4QRI4Q7": {
+   "id": "prod_VpMsvxP4QRI4Q7",
+   "name": "Position 47",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMssX5UuP6ptr": {
+   "id": "prod_VpMssX5UuP6ptr",
+   "name": "Position 46",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsWLYKuCb5sO": {
+   "id": "prod_VpMsWLYKuCb5sO",
+   "name": "Position 45",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs7CUco3Um6O": {
+   "id": "prod_VpMs7CUco3Um6O",
+   "name": "Position 44",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsTHNA0JIY7n": {
+   "id": "prod_VpMsTHNA0JIY7n",
+   "name": "Position 43",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsFXmjM8DiQf": {
+   "id": "prod_VpMsFXmjM8DiQf",
+   "name": "Position 42",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsTBTY02iq8J": {
+   "id": "prod_VpMsTBTY02iq8J",
+   "name": "Position 41",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsBhvLgx1snV": {
+   "id": "prod_VpMsBhvLgx1snV",
+   "name": "Position 40",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsFLr2Thh6cz": {
+   "id": "prod_VpMsFLr2Thh6cz",
+   "name": "Position 39",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsN3LhGcyn8r": {
+   "id": "prod_VpMsN3LhGcyn8r",
+   "name": "Position 38",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsw3wcbiUPoO": {
+   "id": "prod_VpMsw3wcbiUPoO",
+   "name": "Position 37",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsrRRs8UN1Hx": {
+   "id": "prod_VpMsrRRs8UN1Hx",
+   "name": "Position 36",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsQBjQfQaHt6": {
+   "id": "prod_VpMsQBjQfQaHt6",
+   "name": "Position 35",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsLmeqS3P5MS": {
+   "id": "prod_VpMsLmeqS3P5MS",
+   "name": "Position 34",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsQbBqzC8QjL": {
+   "id": "prod_VpMsQbBqzC8QjL",
+   "name": "Position 33",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMscahDlJCALW": {
+   "id": "prod_VpMscahDlJCALW",
+   "name": "Position 32",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsQKncBLapmV": {
+   "id": "prod_VpMsQKncBLapmV",
+   "name": "Position 31",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsUSUVIVA5kY": {
+   "id": "prod_VpMsUSUVIVA5kY",
+   "name": "Position 30",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsb92g1VEzsf": {
+   "id": "prod_VpMsb92g1VEzsf",
+   "name": "Position 29",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsHdV0Grd1Ed": {
+   "id": "prod_VpMsHdV0Grd1Ed",
+   "name": "Position 28",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsYm4Emd7fTx": {
+   "id": "prod_VpMsYm4Emd7fTx",
+   "name": "Position 27",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs52tHmcQ8A0": {
+   "id": "prod_VpMs52tHmcQ8A0",
+   "name": "Position 26",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMspz2ljUiWzf": {
+   "id": "prod_VpMspz2ljUiWzf",
+   "name": "Position 25",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsZQiZuuBRIa": {
+   "id": "prod_VpMsZQiZuuBRIa",
+   "name": "Position 24",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsFb2jsq7OCh": {
+   "id": "prod_VpMsFb2jsq7OCh",
+   "name": "Position 23",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsT4nvblMJ8W": {
+   "id": "prod_VpMsT4nvblMJ8W",
+   "name": "Position 22",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsH8GKnEpHET": {
+   "id": "prod_VpMsH8GKnEpHET",
+   "name": "Position 21",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs8pNb8OpPgn": {
+   "id": "prod_VpMs8pNb8OpPgn",
+   "name": "Position 20",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsrG3trvHPWE": {
+   "id": "prod_VpMsrG3trvHPWE",
+   "name": "Position 19",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsr5vFxuNrwk": {
+   "id": "prod_VpMsr5vFxuNrwk",
+   "name": "Position 18",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs8Z0fknllSv": {
+   "id": "prod_VpMs8Z0fknllSv",
+   "name": "Position 17",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMswArUAYcRRF": {
+   "id": "prod_VpMswArUAYcRRF",
+   "name": "Position 16",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsNDzxiqddzr": {
+   "id": "prod_VpMsNDzxiqddzr",
+   "name": "Position 15",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsmejIsjZQe6": {
+   "id": "prod_VpMsmejIsjZQe6",
+   "name": "Position 14",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMshMHJUHICjS": {
+   "id": "prod_VpMshMHJUHICjS",
+   "name": "Position 13",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMslfFx4Ns4NU": {
+   "id": "prod_VpMslfFx4Ns4NU",
+   "name": "Position 12",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsnP94N6RJVd": {
+   "id": "prod_VpMsnP94N6RJVd",
+   "name": "Position 11",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs1d4cANrqwF": {
+   "id": "prod_VpMs1d4cANrqwF",
+   "name": "Position 10",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsRm4HLgKSuJ": {
+   "id": "prod_VpMsRm4HLgKSuJ",
+   "name": "Position 9",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMspRmnHsUxnu": {
+   "id": "prod_VpMspRmnHsUxnu",
+   "name": "Position 8",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsYASqWScXlH": {
+   "id": "prod_VpMsYASqWScXlH",
+   "name": "Position 7",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsO9TFNVGlgG": {
+   "id": "prod_VpMsO9TFNVGlgG",
+   "name": "Position 6",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMsuWEHu7wR3T": {
+   "id": "prod_VpMsuWEHu7wR3T",
+   "name": "Position 5",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs1Pi3mHyWiA": {
+   "id": "prod_VpMs1Pi3mHyWiA",
+   "name": "Position 4",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMs51Tsb2O75O": {
+   "id": "prod_VpMs51Tsb2O75O",
+   "name": "Position 3",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMr9yg5CJuigO": {
+   "id": "prod_VpMr9yg5CJuigO",
+   "name": "Position 2",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  },
+  "prod_VpMrhRFAi0MPIe": {
+   "id": "prod_VpMrhRFAi0MPIe",
+   "name": "Position 1",
+   "description": null,
+   "unit_label": null,
+   "metadata": {}
+  }
+ },
+ "payment": {
+  "payment_method": null,
+  "mandate_reference": null,
+  "bank_transfer": null,
+  "paid_with": null
+ },
+ "pdf": null,
+ "scenario": "many_lines"
+}

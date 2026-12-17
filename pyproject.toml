@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stripe-xrechnung"
+version = "0.1.0"
+description = "Turn Stripe invoices and credit notes into XRechnung e-invoices (EN 16931, CII or UBL)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "factur-x>=3.6",
+    "lxml>=5",
+    "iso4217>=1.11",
+]
+keywords = ["stripe", "xrechnung", "e-invoice", "en16931", "zugferd", "cii", "ubl", "leitweg-id"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: German",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.hatch.build.targets.sdist]
+exclude = [".validator", ".venv"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
